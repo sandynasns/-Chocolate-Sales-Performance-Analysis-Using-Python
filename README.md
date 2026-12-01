@@ -1,2 +1,2 @@
 # -Chocolate-Sales-Performance-Analysis-Using-Python
- Chocolate Sales Performance Analysis  project analyzes chocolate sales transaction data to identify important patterns and trends in sales performance.
+Analysed chocolate sales data using Python to identify revenue trends, product performance, country-wise sales and key business insights through data analysis and visualisation.
